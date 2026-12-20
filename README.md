@@ -2,70 +2,78 @@
 
 ## Project Overview
 
-The Student Academic Performance Management System is a C-based console application designed to collect, validate, process and display student academic information.
+The Student Academic Performance Management System is a console-based application developed in C. It allows a lecturer to capture student information, enter assessment marks and calculate a student's final academic mark using predefined assessment weightings.
 
-The system allows a lecturer to enter their personal details, capture a student's information, record assessment marks and calculate the student's final academic mark using predefined assessment weightings.
+The project demonstrates the use of fundamental C programming concepts to solve a practical academic record-management problem.
 
-The project focuses on applying fundamental programming concepts to solve a practical academic administration problem.
+## Features
 
-## Project Objectives
+- Capture lecturer information.
+- Capture student names and surnames.
+- Accept and validate a 9-digit student number.
+- Capture marks for four assessments.
+- Validate assessment marks within the range of 0–100.
+- Calculate the final mark using weighted assessment contributions.
+- Display a structured student summary.
 
-- Collect lecturer and student information.
-- Validate student numbers and assessment marks.
-- Record assessment results.
-- Calculate final marks automatically using assessment weightings.
-- Generate a structured student performance summary.
-- Expand the system to support multiple students and additional academic subjects.
-
-## Assessment Weighting
+## Assessment Weightings
 
 | Assessment | Weight |
 |---|---:|
 | Test 1 | 10% |
 | Test 2 | 10% |
 | Assignment | 10% |
-| Exam | 70% |
+| Examination | 70% |
 | **Total** | **100%** |
 
 ## Technologies Used
 
-- Programming Language: C
-- Compiler: GCC (or another standard C compiler)
-- Development Environment: Visual Studio Code / Code::Blocks
-- Version Control: Git and GitHub
+- C Programming Language
+- GCC Compiler
+- Visual Studio Code
+- Git and GitHub (version control)
 
-## Programming Concepts Implemented
+## Programming Concepts Demonstrated
 
 - Functions and modular programming
-- Structures (`struct`)
-- Pointers and memory addresses
 - Arrays and loops
+- Pointers
+- Structures (if used in the published source version)
 - Conditional statements
 - Input validation
-- Mathematical calculations
-- Preprocessor directives and constants
 - String handling
+- Arithmetic operations and weighted calculations
 
-## Current Functionality
+## How to Compile and Run
 
-The current version supports one student record at a time.
+Make sure GCC is installed and available in your terminal.
 
-It collects lecturer and student details, validates the student number and assessment marks, calculates the final mark and displays a student summary.
+Compile the program:
 
-The current version does not yet store records permanently in a database or file.
+```bash
+gcc -std=c11 -Wall -Wextra -pedantic main.c -o student_system.exe
+```
 
-## Planned Improvements
+Run the program in Windows PowerShell:
 
-1. Support multiple student records using arrays of structures.
-2. Introduce functions for managing and searching student records.
-3. Calculate class averages and other academic statistics.
-4. Support multiple academic subjects and configurable assessment weightings.
-5. Introduce file handling for persistent record storage.
-6. Improve input validation and error handling.
-7. Develop a more comprehensive reporting system.
+```powershell
+.\student_system.exe
+```
 
-## Project Goal
+## Current Limitations
 
-The long-term goal is to develop a modular student academic management application that simplifies the process of capturing, calculating and managing student academic performance.
+- The application currently processes one student record at a time.
+- Student information is not permanently stored in a file or database.
+- Assessment weightings are predefined in the source code.
 
-This project will evolve through incremental improvements, with an emphasis on readable code, maintainability and practical application of computer programming concepts.
+## Future Improvements
+
+- Support multiple student records.
+- Implement file handling for permanent data storage.
+- Add student record searching and updating.
+- Calculate class averages and other statistics.
+- Support multiple subjects.
+
+## Project Status
+
+Initial console-based implementation completed. Further development and improvements are planned.
