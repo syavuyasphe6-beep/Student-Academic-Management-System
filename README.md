@@ -38,7 +38,7 @@ The project demonstrates the use of fundamental C programming concepts to solve 
 - Functions and modular programming
 - Arrays and loops
 - Pointers
-- Structures (if used in the published source version)
+- - Structures (`struct` and `typedef`)
 - Conditional statements
 - Input validation
 - String handling
